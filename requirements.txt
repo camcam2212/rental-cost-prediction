@@ -141,7 +141,7 @@ truststore @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs
 typer==0.9.0
 typing_extensions==4.8.0
 tzlocal==5.2
-ujson==5.8.0
+ujson==5.12.0
 uritemplate==4.1.1
 urllib3 @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_068obtb882/croot/urllib3_1698257558009/work
 uvicorn==0.24.0.post1
